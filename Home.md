@@ -1,1 +1,1 @@
-Hi, Please look into the sidebar for exercise questions.
+Hi, Please look into the sidebar in your right for exercise questions. I have added new pages for exercises.
